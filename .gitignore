@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Debug output
+debug/*
+!debug/.gitkeep
+
+# Logs
+checker.log
+
+# PDFs
+*.pdf
+
+# IDE
+.vscode/
+.idea/

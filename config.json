@@ -1,0 +1,30 @@
+{
+  "product_url": "https://shop.amul.com/en/product/amul-high-protein-rose-lassi-200-ml-or-pack-of-30",
+  "pincode": "560102",
+  "check_interval_seconds": 30,
+
+  "notifications": {
+    "desktop": {
+      "enabled": true
+    },
+
+    "telegram": {
+      "enabled": false,
+      "chat_id": "YOUR_CHAT_ID"
+    },
+
+    "email": {
+      "enabled": true,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "sender_email": "vineetkukreti34@gmail.com",
+      "receiver_email": "vineetkukreti34@gmail.com"
+    },
+
+    "twilio": {
+      "enabled": true,
+      "from_number": "+18143956247",
+      "to_number": "+917983207219"
+    }
+  }
+}
